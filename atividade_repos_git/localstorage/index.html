@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendendo JSON</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Aprendendo JSON</h1>
+        <p>Conheça a sintaxe, os valores e os métodos JSON.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>JSON Syntax</h2>
+            <p>JSON (JavaScript Object Notation) é um formato textual utilizado para armazenar e transmitir dados de maneira organizada. Sua sintaxe é composta por pares de chave e valor, utilizando chaves {} para objetos e colchetes [] para arrays. As chaves devem ser escritas entre aspas duplas, e os elementos são separados por vírgulas.</p>
+        </section>
+
+        <section>
+            <h2>JSON Values</h2>
+            <p>Os valores JSON são os tipos de dados que podem ser utilizados dentro da estrutura JSON. Eles incluem:
+                <ul>
+                    <li>Strings: textos</li>
+                    <li>Números: inteiros ou decimais</li>
+                    <li>Booleanos: valores verdadeiro ou falso</li>
+                    <li>Objetos: conjunto de pares de chave e valor</li>
+                    <li>Arrays: lista de valores</li>
+                    <li>null: ausência de valor</li>
+                </ul>
+                <br>
+                Esses tipos permitem organizar diferentes informações de maneira estruturada, facilitando sua utilização por aplicações e sistemas.
+            </p>
+        </section>
+
+        <section>
+            <h2>JSON Parse</h2>
+            <p>O JSON.parse() é um método JavaScript utilizado para converter uma string contendo dados no formato JSON em um valor JavaScript, como um objeto ou array. Ele permite que os dados recebidos como texto sejam interpretados e utilizados pelo programa.
+            
+            Nesse caso, o texto JSON é transformado em um objeto JavaScript, permitindo acessar suas propriedades, como o nome.
+            </p>
+        </section>
+
+        <section>
+            <h2>JSON Stringify</h2>
+            <p>O JSON.stringify() é um método JavaScript que transforma um valor JavaScript, como um objeto ou array, em uma string no formato JSON. Esse processo permite que os dados sejam armazenados ou transmitidos como texto.
+                <br> <br>
+                Segue exemplo:
+                    const dados = { <br>
+                    nome: "Carlos", <br>
+                    idade: 17}; <br>
+                    const texto = JSON.stringify(dados); <br>
+                    console.log(texto);
+                <br> <br>
+                Nesse exemplo, o objeto dados é convertido em uma string JSON, podendo ser utilizada em processo de armazenamento ou comunicação entre sistemas.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fontes de pesquisa:</p>
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON">
+            MDN Web Docs
+        </a>
+    </footer>
+
+</body>
+</html>
